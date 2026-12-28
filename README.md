@@ -17,7 +17,7 @@ Sebaliknya, Clothing Sets memiliki jumlah produk dan nilai transaksi terendah, m
 
 Namun, ketika nilai transaksi dibandingkan dengan jumlah produk, Clothing Sets menghasilkan sekitar $435,30 per produk, lebih tinggi daripada Jumpsuits & Rompers yang menghasilkan sekitar $254,88 per produk.
 
-Kesimpulan Bisnis
+**Kesimpulan Bisnis**
 
 Hasil ini menunjukkan bahwa jumlah produk bukan satu-satunya faktor yang menentukan nilai transaksi kategori.
 
@@ -30,3 +30,5 @@ Jeans: Pertahankan pemantauan kategori karena kontribusi penjualannya besar.
 Jumpsuits & Rompers: Prioritaskan evaluasi produktivitas katalog.
 Clothing Sets: Uji potensi pertumbuhan sebelum menambah variasi produk.
 Intimates: Lengkapi analisis nilai transaksi untuk menilai apakah katalog terbesar juga produktif.
+
+
