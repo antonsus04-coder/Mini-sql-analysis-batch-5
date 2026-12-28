@@ -1,28 +1,9 @@
---Tugas Bootcamp 5
---Tugas 1
-SELECT
-  p.name,
-  p.category,
-  p.department,
-  p.brand,
-  p.retail_price,
-FROM
-  `bigquery-public-data.thelook_ecommerce.products` AS p
-ORDER BY 4 ASC
-LIMIT 20;
-
---Tugas 2
-SELECT
-  p.name,
-  p.category,
-  p.brand,
-  p.retail_price,
-FROM
-  `bigquery-public-data.thelook_ecommerce.products` AS p
-WHERE p.retail_price > 100
-ORDER BY 4 DESC;
+--Tugas Bootcamp Sesi 5
 
 --Tugas 3
+--Evaluasi Kategori Produk
+--Kategori dengan produk terbanyak
+--Urutkan dari jumlah produk terbanyak
 SELECT
   p.category,
   COUNT (p.id) AS Jumlah_Item
@@ -31,19 +12,12 @@ FROM
 GROUP BY 1
 ORDER BY 2 DESC;
 
---Tugas 4
-SELECT
-  oi.order_id,
-  oi.user_id,
-  oi.status,
-  oi.created_at,
-  u.first_name,
-  u.last_name
-FROM `bigquery-public-data.thelook_ecommerce.orders` AS oi           --Tabel 1
-INNER JOIN `bigquery-public-data.thelook_ecommerce.users` AS u       --Tabel 2
-  ON oi.user_id = u.id;
+
 
 --Tugas 5
+--Analisa Penjualan Per Kategori
+--Menggabungkan tabel order_items dan tabel products
+--Mengetahui kategori produk dengan nilai penjualan terbesar
 SELECT
   p.category,
   SUM (oi.sale_price) AS Nilai_Transaksi_Per_Item
